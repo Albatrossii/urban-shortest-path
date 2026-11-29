@@ -1,0 +1,4 @@
+# Preserve the exact data bytes recorded in the SHA-256 manifests.
+/member3/data/**/*.csv -text
+/member3/data/**/*.json -text
+/member3/src/algorithms.py text eol=lf

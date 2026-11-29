@@ -3,20 +3,20 @@
 当前已完成：实验参数、接口约定、空白结果表、独立正确性检查、计时程序、汇总程序、示例联调、交接文案与论文实验章节框架。
 2026年11月25日更新：40节点路网、三情景、原始加载器和校验器已接入。
 最新状态：四种规模数据已补齐、40组固定查询已生成。
-当前仅等待罗永军的正式两算法及基准路线复核。
+成员二正式两算法已接入，基准道路序列及全部正式查询已通过正确性核验。成员二交接文件在 ../submissions/luo-yongjun/。
 运行 python3 -m src.scale_check 可检查四规模数据端联调。
 可先运行 python3 -m src.scenario_check 检查数据端联调。
 尚未运行正式实验，尚无论文可引用的正式实验数字。
 
 一、先阅读 docs/成员三操作指南.pdf 和 docs/队友交接说明.txt。
 二、在本文件所在文件夹打开终端，使用 Python 3.10 或以上版本：
-   python3 -m pip install -r requirements.txt
+   python3 -X utf8 -m pip install -r requirements.txt
    python3 -m src.experiments --mode demo --quick
    Windows 可将 python3 换为 python。
    示例运行结果写入 demo_results，文件上标明 DEMO_ONLY，不得作为论文结果。
 
-三、收到队友文件后：
-   1. 按 docs/队友交接说明.txt 的目录放置数据和代码。
+三、正式实验步骤：
+   1. 数据和算法已接入，可用 python3 -m examples.city40_search 检查正常情景的调用结果。组内共同冻结版本后再开始计时。
    2. 已生成查询时跳过；需从头生成时才执行 python3 -m src.prepare --queries
    3. python3 -m src.experiments --check
    4. python3 -m src.experiments --scope scenario
@@ -37,6 +37,6 @@
 
 六、可运行自检：
    python3 -m unittest discover -s tests -v
-   这些测试针对成员三工具，不代表队友正式算法已经通过验收。
+   测试覆盖实验工具、数据接入和正式算法回归用例。逐查询正确性核验使用第三部分的 --check 命令。
 
 说明：此准备包不含正式路网生成器、不替代成员一的数据成果或成员二的算法成果。
