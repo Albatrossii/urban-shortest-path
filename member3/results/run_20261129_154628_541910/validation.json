@@ -1,0 +1,333 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "algorithm": "dijkstra",
+      "case": "A->C",
+      "passed": true
+    },
+    {
+      "algorithm": "dijkstra",
+      "case": "A->A",
+      "passed": true
+    },
+    {
+      "algorithm": "dijkstra",
+      "case": "A->Z",
+      "passed": true
+    },
+    {
+      "algorithm": "dijkstra",
+      "case": "封路绕行",
+      "passed": true
+    },
+    {
+      "algorithm": "dijkstra",
+      "case": "等成本路线",
+      "passed": true
+    },
+    {
+      "algorithm": "dijkstra",
+      "case": "起点不存在",
+      "passed": true
+    },
+    {
+      "algorithm": "dijkstra",
+      "case": "终点不存在",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "A->C",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "A->A",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "A->Z",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "封路绕行",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "等成本路线",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "起点不存在",
+      "passed": true
+    },
+    {
+      "algorithm": "astar",
+      "case": "终点不存在",
+      "passed": true
+    },
+    {
+      "graph_id": "city40",
+      "scenario_id": "normal",
+      "query_id": "city_Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "city40",
+      "scenario_id": "congested",
+      "query_id": "city_Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "city40",
+      "scenario_id": "closed",
+      "query_id": "city_Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q02",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q03",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q04",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q05",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q06",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q07",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q08",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q09",
+      "passed": true
+    },
+    {
+      "graph_id": "grid100",
+      "scenario_id": "normal",
+      "query_id": "Q10",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q02",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q03",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q04",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q05",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q06",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q07",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q08",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q09",
+      "passed": true
+    },
+    {
+      "graph_id": "grid400",
+      "scenario_id": "normal",
+      "query_id": "Q10",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q02",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q03",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q04",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q05",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q06",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q07",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q08",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q09",
+      "passed": true
+    },
+    {
+      "graph_id": "grid900",
+      "scenario_id": "normal",
+      "query_id": "Q10",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q01",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q02",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q03",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q04",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q05",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q06",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q07",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q08",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q09",
+      "passed": true
+    },
+    {
+      "graph_id": "grid1600",
+      "scenario_id": "normal",
+      "query_id": "Q10",
+      "passed": true
+    }
+  ]
+}
