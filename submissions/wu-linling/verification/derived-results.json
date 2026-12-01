@@ -1,0 +1,228 @@
+{
+  "formal_run": "run_20261129_154628_541910",
+  "scenario": {
+    "baseline_roads": [
+      "R000",
+      "R003",
+      "R018",
+      "R032",
+      "R035",
+      "R049",
+      "R051",
+      "R053",
+      "R055",
+      "R057",
+      "R059"
+    ],
+    "interventions": [
+      {
+        "road_id": "R032",
+        "endpoints": [
+          "N17",
+          "N18"
+        ],
+        "base_kmh": 40.0,
+        "normal_seconds": 18.0,
+        "congested_seconds": 60.0
+      },
+      {
+        "road_id": "R035",
+        "endpoints": [
+          "N18",
+          "N26"
+        ],
+        "base_kmh": 60.0,
+        "normal_seconds": 12.0,
+        "congested_seconds": 40.0
+      },
+      {
+        "road_id": "R049",
+        "endpoints": [
+          "N26",
+          "N27"
+        ],
+        "base_kmh": 60.0,
+        "normal_seconds": 12.0,
+        "congested_seconds": 40.0
+      },
+      {
+        "road_id": "R051",
+        "endpoints": [
+          "N27",
+          "N28"
+        ],
+        "base_kmh": 50.0,
+        "normal_seconds": 14.4,
+        "congested_seconds": 48.0
+      }
+    ],
+    "baseline_seconds_if_kept_under_congestion": 324.8,
+    "congested_optimized_seconds": 205.2,
+    "changes": {
+      "congested": {
+        "shared_count": 5,
+        "added_roads": [
+          "R002",
+          "R004",
+          "R006",
+          "R009",
+          "R024",
+          "R039"
+        ],
+        "removed_roads": [
+          "R003",
+          "R018",
+          "R032",
+          "R035",
+          "R049",
+          "R051"
+        ],
+        "added_seconds": 106.8,
+        "removed_normal_seconds": 94.8
+      },
+      "closed": {
+        "shared_count": 8,
+        "added_roads": [
+          "R034",
+          "R036",
+          "R039"
+        ],
+        "removed_roads": [
+          "R035",
+          "R049",
+          "R051"
+        ],
+        "added_seconds": 48.0,
+        "removed_normal_seconds": 38.4
+      }
+    }
+  },
+  "performance": {
+    "scales": {
+      "grid100": {
+        "astar_faster": 9,
+        "paired_speedup_min": 0.8911861023259989,
+        "paired_speedup_max": 1.786866040103099,
+        "paired_speedup_median": 1.3648224506760211,
+        "expansion_reduction_min": 0.20408163265306123,
+        "expansion_reduction_max": 0.6091954022988506,
+        "different_paths": 0
+      },
+      "grid400": {
+        "astar_faster": 10,
+        "paired_speedup_min": 1.0956460266908832,
+        "paired_speedup_max": 1.5950997351687646,
+        "paired_speedup_median": 1.310925830783426,
+        "expansion_reduction_min": 0.31382978723404253,
+        "expansion_reduction_max": 0.5015384615384615,
+        "different_paths": 1
+      },
+      "grid900": {
+        "astar_faster": 10,
+        "paired_speedup_min": 1.03613730900775,
+        "paired_speedup_max": 1.8121840450729987,
+        "paired_speedup_median": 1.3123638603785155,
+        "expansion_reduction_min": 0.2691867124856816,
+        "expansion_reduction_max": 0.570855614973262,
+        "different_paths": 1
+      },
+      "grid1600": {
+        "astar_faster": 9,
+        "paired_speedup_min": 0.9077062996861145,
+        "paired_speedup_max": 1.6900606861457657,
+        "paired_speedup_median": 1.4087496828043662,
+        "expansion_reduction_min": 0.1733416770963705,
+        "expansion_reduction_max": 0.527588813303099,
+        "different_paths": 2
+      }
+    },
+    "astar_not_faster": [
+      {
+        "graph_id": "grid100",
+        "query_id": "Q05",
+        "start": "N0098",
+        "goal": "N0001",
+        "dijkstra_expanded": 98,
+        "astar_expanded": 78,
+        "dijkstra_median_ms": 0.03305470049916806,
+        "astar_median_ms": 0.03709068219633943,
+        "dijkstra_p25_ms": 0.032968645590682195,
+        "dijkstra_p75_ms": 0.03326944717138103,
+        "astar_p25_ms": 0.03697462520798669,
+        "astar_p75_ms": 0.03730560191347754
+      },
+      {
+        "graph_id": "grid1600",
+        "query_id": "Q06",
+        "start": "N1210",
+        "goal": "N0119",
+        "dijkstra_expanded": 1598,
+        "astar_expanded": 1321,
+        "dijkstra_median_ms": 0.726295392857143,
+        "astar_median_ms": 0.8001436071428571,
+        "dijkstra_p25_ms": 0.7224375178571429,
+        "dijkstra_p75_ms": 0.7296599732142857,
+        "astar_p25_ms": 0.7967369642857143,
+        "astar_p75_ms": 0.803333705357143
+      }
+    ],
+    "different_paths": [
+      {
+        "graph_id": "grid400",
+        "query_id": "Q01",
+        "start": "N0163",
+        "goal": "N0354",
+        "times_s": [
+          328.8,
+          328.8
+        ],
+        "distances_m": [
+          4000.0,
+          4000.0
+        ]
+      },
+      {
+        "graph_id": "grid900",
+        "query_id": "Q06",
+        "start": "N0040",
+        "goal": "N0882",
+        "times_s": [
+          515.9999999999999,
+          515.9999999999999
+        ],
+        "distances_m": [
+          6800.0,
+          6800.0
+        ]
+      },
+      {
+        "graph_id": "grid1600",
+        "query_id": "Q07",
+        "start": "N1317",
+        "goal": "N0207",
+        "times_s": [
+          839.9999999999997,
+          839.9999999999997
+        ],
+        "distances_m": [
+          11400.0,
+          11400.0
+        ]
+      },
+      {
+        "graph_id": "grid1600",
+        "query_id": "Q09",
+        "start": "N0071",
+        "goal": "N1411",
+        "times_s": [
+          785.9999999999998,
+          785.9999999999998
+        ],
+        "distances_m": [
+          10800.0,
+          10800.0
+        ]
+      }
+    ]
+  }
+}
