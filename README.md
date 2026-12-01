@@ -104,3 +104,7 @@ python3 -m src.validate_data --nodes data/sample/nodes.csv --roads data/sample/r
 ## 成员四图表交接
 
 蒋宇杰已交付四张图、两张表和图注，成员三已核对关键数值与路线。吴林岭可依据[交接说明](submissions/jiang-yujie/README.md)整合论文。
+
+## 吴林岭论文终稿
+
+[论文终稿与核验](submissions/wu-linling/README.md)包含 Word、PDF、论文图件、复现入口和汇报提纲。论文使用 11 月 29 日的正式运行数据，Windows 复现已逐条核对 86 个查询与算法组合。
