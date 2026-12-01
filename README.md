@@ -100,3 +100,7 @@ python3 -m src.validate_data --nodes data/sample/nodes.csv --roads data/sample/r
 主目标是预计通行时间最短，单位秒；同时记录该路线距离（米）。算法耗时单位毫秒。交通情景采用静态模拟参数，不代表真实城市实测出行时间。
 
 本仓库用于课程协作，尚未指定开源许可证。
+
+## 成员四图表交接
+
+蒋宇杰已交付四张图、两张表和图注，成员三已核对关键数值与路线。吴林岭可依据[交接说明](submissions/jiang-yujie/README.md)整合论文。
